@@ -54,3 +54,11 @@ body{
 p{
     font-size: 18px;
 }
+nav{
+    text-align: center;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+}
