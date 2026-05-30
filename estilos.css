@@ -1,0 +1,45 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+nav{
+    margin-bottom: 20px;
+}
+
+a{
+    margin-right: 15px;
+}
+
+.caja{
+    border: 2px solid black;
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+}
+
+.contenedor-tarjetas{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tarjeta{
+    border: 2px solid black;
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.seleccionada{
+    background-color: lightgreen;
+    border: 3px solid green;
+}
+
+button{
+    padding: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
