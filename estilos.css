@@ -43,3 +43,14 @@ button{
     margin: 10px;
     cursor: pointer;
 }
+h1{
+    text-align: center;
+}
+
+body{
+    background-color: #f4f4f4;
+}
+
+p{
+    font-size: 18px;
+}
